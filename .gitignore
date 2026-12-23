@@ -1,0 +1,76 @@
+# ==========================================
+# .NET 10 / C# / Visual Studio (Backend)
+# ==========================================
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+packages/
+artifacts/
+project.lock.json
+project.fragment.lock.json
+*.nupkg
+*.snupkg
+*.pidb
+*.userprefs
+PublishProfiles/
+
+# Secretos y configuración local de .NET
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/appsettings.*.local.json
+secrets.json
+
+# ==========================================
+# Expo / React Native / Node (Frontend)
+# ==========================================
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+**/expo-env.d.ts
+.metro-health-check*
+*.tsbuildinfo
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+pnpm-debug.log*
+*.log
+
+# Certificados y firmas móviles
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.pem
+
+# ==========================================
+# Variables de entorno
+# ==========================================
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# ==========================================
+# Editores y Windows / macOS
+# ==========================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
