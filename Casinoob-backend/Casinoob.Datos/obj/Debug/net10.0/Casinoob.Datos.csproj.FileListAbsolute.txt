@@ -1,0 +1,17 @@
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\bin\Debug\net10.0\Casinoob.Datos.deps.json
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\bin\Debug\net10.0\Casinoob.Datos.dll
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\bin\Debug\net10.0\Casinoob.Datos.pdb
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.AssemblyInfoInputs.cache
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.AssemblyInfo.cs
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.csproj.CoreCompileInputs.cache
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.sourcelink.json
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.dll
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\refint\Casinoob.Datos.dll
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.Datos.pdb
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\ref\Casinoob.Datos.dll
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\Casinoob.Datos\obj\Debug\net10.0\Casinoob.D76E1B52.Up2Date
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\casinoob.datos\bin\Debug\net10.0\Casinoob.Datos.runtimeconfig.json
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\casinoob.datos\bin\Debug\net10.0\Casinoob.Datos.runtimeconfig.dev.json
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\casinoob.datos\obj\Debug\net10.0\Casinoob.Datos.csproj.AssemblyReference.cache
+C:\Users\chris\OneDrive\Documentos\casinoob\Casinoob-backend\casinoob.datos\obj\Debug\net10.0\Casinoob.Datos.genruntimeconfig.cache

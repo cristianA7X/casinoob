@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/database/">
+    <File Path="01_schema.sql" />
+    <File Path="02_seed.sql" />
+  </Folder>
+  <Project Path="Casinoob.Datos/Casinoob.Datos.csproj" Id="d846b014-7e09-44eb-8a63-3a5168bb1b4c" />
+  <Project Path="Casinoob.Logica.Tests/Casinoob.Logica.Tests.csproj" Id="f7056144-b809-4580-ac62-8d60b22879f2" />
+  <Project Path="Casinoob.Logica/Casinoob.Logica.csproj" Id="c633d691-a42d-40cd-8a86-52b75c966c63" />
+  <Project Path="Casinoob.Presentacion/Casinoob.Presentacion.csproj" Id="b615494a-fdee-4a31-8f8a-1c05c69be1bc" />
+</Solution>

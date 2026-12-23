@@ -1,0 +1,6 @@
+@Casinoob.Presentacion_HostAddress = http://localhost:5254
+
+GET {{Casinoob.Presentacion_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
